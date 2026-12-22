@@ -5,4 +5,6 @@
 #logging - ведение журнала работы программы.
 #unittest - автоматическое тестирование.
 
-#line_profiler>=5.1
+line_profiler>=5.1
+pytest>=7.0
+coverage>=7.0
