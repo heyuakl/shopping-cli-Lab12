@@ -609,4 +609,4 @@ coverage report
 
 Вариант 12 — Shopping CLI
 
-**Репозиторий этой лабораторной работы находится [тут](https://github.com/heyuakl/shopping-cli-Lab10)**
+**Репозиторий этой лабораторной работы находится [тут](https://github.com/heyuakl/shopping-cli-Lab12)**
